@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Global university finder</title>
+<link rel="icon" type="image/png" sizes="32x32" href="icon.jpg">
+<link rel="stylesheet" href="Final.css" />
+</head>
+<body>
+<div class="app-container">
+<header>
+<h1>University Explorer</h1>
+<p>Search for any country to explore its universities and details</p>
+</header>
+<section id="globe-section">
+<div id="globeCanvas"></div>
+</section>
+<section id="search-section">
+<input type="text" id="countryInput" placeholder="Enter a country name......"/>
+<button id="searchBtn">Search</button>
+</section>
+<section id="result-section" style="display: none;">
+<div id="countryData"></div>
+<div id="universityData"></div>
+</section>
+<footer>
+<p>Built using Country, University and weather API's 🌍</p>
+</footer>
+</div>
+<script src="https://unpkg.com/three@0.157.0/build/three.min.js"></script>
+<script src="https://unpkg.com/globe.gl"></script>
+<script src="Final.js"></script>
+</body>
+</html>
